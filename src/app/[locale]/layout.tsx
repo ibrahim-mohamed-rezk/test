@@ -31,16 +31,10 @@ export default async function LocaleLayout({
     <html dir={locale === "ar" ? "rtl" : "ltr"} lang={locale}>
       <body>
         <NextIntlClientProvider locale={locale} messages={messages}>
-          {/* <ReduxProvider> */}
           <ClientToaster />
-          <Header />
           <main className="bg-[var(--color-text-black)] min-h-screen rounded-tl-[20px] md:rounded-tl-[30px] lg:rounded-tl-[40px] rounded-tr-[20px] md:rounded-tr-[30px] border-b-0 pb-[50px] lg:rounded-tr-[40px]">
             {children}
           </main>
-          <Footer />
-          {/* <ToastContainer /> */}
-          {/* <AutoLogin /> */}
-          {/* </ReduxProvider> */}
         </NextIntlClientProvider>
       </body>
     </html>
